@@ -110,3 +110,18 @@ footer a{color:#fff}
   body{padding-bottom:0}
   .bar{display:none}
 }
+
+/* sub-pages (03.12) */
+.crumbs{font-size:.9rem;color:var(--muted);margin-bottom:10px}
+.crumbs a{color:var(--navy)}
+.more{margin:12px 0 0;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.about p{max-width:760px}
+.nav a[aria-current=page]{color:var(--red)}
+
+/* Android app banner (03.12) */
+.appban{display:flex;align-items:center;gap:8px;background:var(--navy-d);color:#fff;padding:8px 12px;font-size:.92rem}
+.appban[hidden]{display:none}
+.appban a{color:#fff;text-decoration:none;flex:1}
+.appban a strong{margin-left:6px;text-decoration:underline}
+.appban button{background:none;border:0;color:#fff;font-size:1.4rem;line-height:1;padding:4px 8px;cursor:pointer}
