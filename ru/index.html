@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Medi Art Clinic — гинекология и лаборатория в Ташкенте</title>
+<title>Medi Art Clinic — гинеколог и анализы в Ташкенте, Яшнабад</title>
 <meta name="description" content="Medi Art Clinic, Ташкент, Яшнабад: приём гинеколога, УЗИ и лаборатория. Анализы в 6 пунктах или на дому. Колл-центр +998 99 171 38 38, Пн–Сб 07:00–17:00.">
 <link rel="canonical" href="https://mediartclinic.uz/ru/">
 <link rel="alternate" hreflang="uz" href="https://mediartclinic.uz/">
@@ -11,8 +11,8 @@
 <link rel="alternate" hreflang="x-default" href="https://mediartclinic.uz/">
 <meta name="theme-color" content="#22466B">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Medi Art">
-<meta property="og:title" content="Medi Art Clinic — гинекология и лаборатория в Ташкенте">
+<meta property="og:site_name" content="Medi Art Clinic">
+<meta property="og:title" content="Medi Art Clinic — гинеколог и анализы в Ташкенте, Яшнабад">
 <meta property="og:description" content="Medi Art Clinic, Ташкент, Яшнабад: приём гинеколога, УЗИ и лаборатория. Анализы в 6 пунктах или на дому. Колл-центр +998 99 171 38 38, Пн–Сб 07:00–17:00.">
 <meta property="og:url" content="https://mediartclinic.uz/ru/">
 <meta property="og:image" content="https://mediartclinic.uz/assets/og.png">
@@ -20,8 +20,14 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:locale:alternate" content="uz_UZ">
+<meta property="og:image:alt" content="Medi Art Clinic — гинекология и лаборатория, Ташкент">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Medi Art Clinic — гинеколог и анализы в Ташкенте, Яшнабад">
+<meta name="twitter:description" content="Medi Art Clinic, Ташкент, Яшнабад: приём гинеколога, УЗИ и лаборатория. Анализы в 6 пунктах или на дому. Колл-центр +998 99 171 38 38, Пн–Сб 07:00–17:00.">
+<meta name="twitter:image" content="https://mediartclinic.uz/assets/og.png">
+<meta name="twitter:image:alt" content="Medi Art Clinic — гинекология и лаборатория, Ташкент">
 <meta name="apple-itunes-app" content="app-id=6840540483">
+
 <link rel="icon" href="../assets/favicon.ico" sizes="32x32">
 <link rel="icon" href="../assets/favicon-96.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
@@ -36,13 +42,18 @@
     "MedicalBusiness"
    ],
    "@id": "https://mediartclinic.uz/#clinic",
-   "name": "Medi Art",
+   "name": "Medi Art Clinic",
    "alternateName": [
-    "Medi Art Clinic",
+    "Medi Art",
     "Medi Art Lab Clinic",
     "MediArt",
     "Mediart Clinic",
-    "Медиарт"
+    "Медиарт",
+    "Медиарт клиника"
+   ],
+   "knowsLanguage": [
+    "uz",
+    "ru"
    ],
    "description": "Гинекологический центр и медицинская лаборатория в Ташкенте (Яшнабадский район). 6 пунктов сдачи анализов, выездная лаборатория, мобильное приложение для кешбэка.",
    "slogan": "Профилактика и доказательная медицина",
@@ -273,8 +284,20 @@
      }
     ]
    },
-   "logo": "https://mediartclinic.uz/assets/logo.png",
-   "image": "https://mediartclinic.uz/assets/og.png",
+   "logo": {
+    "@type": "ImageObject",
+    "@id": "https://mediartclinic.uz/#logo",
+    "url": "https://mediartclinic.uz/assets/logo.png",
+    "width": 300,
+    "height": 88,
+    "caption": "Medi Art Clinic"
+   },
+   "image": {
+    "@type": "ImageObject",
+    "url": "https://mediartclinic.uz/assets/og.png",
+    "width": 1200,
+    "height": 630
+   },
    "telephone": "+998991713838",
    "contactPoint": [
     {
@@ -353,9 +376,26 @@
      "name": "Оперативная гинекология, в том числе лапароскопические операции"
     }
    ],
-   "department": {
-    "@id": "https://mediartclinic.uz/#lab"
-   },
+   "department": [
+    {
+     "@id": "https://mediartclinic.uz/#lab"
+    },
+    {
+     "@id": "https://mediartclinic.uz/#punkt-stellaris"
+    },
+    {
+     "@id": "https://mediartclinic.uz/#punkt-eramed"
+    },
+    {
+     "@id": "https://mediartclinic.uz/#punkt-steinke"
+    },
+    {
+     "@id": "https://mediartclinic.uz/#punkt-zhukovskaya"
+    },
+    {
+     "@id": "https://mediartclinic.uz/#punkt-drvays"
+    }
+   ],
    "potentialAction": {
     "@type": "ReserveAction",
     "name": "Записаться на приём",
@@ -717,9 +757,9 @@
    "@type": "WebSite",
    "@id": "https://mediartclinic.uz/#website",
    "url": "https://mediartclinic.uz/",
-   "name": "Medi Art",
+   "name": "Medi Art Clinic",
    "alternateName": [
-    "Medi Art Clinic",
+    "Medi Art",
     "Медиарт"
    ],
    "inLanguage": [
@@ -734,7 +774,7 @@
    "@type": "WebPage",
    "@id": "https://mediartclinic.uz/ru/#webpage",
    "url": "https://mediartclinic.uz/ru/",
-   "name": "Medi Art Clinic — гинекология и лаборатория в Ташкенте",
+   "name": "Medi Art Clinic — гинеколог и анализы в Ташкенте, Яшнабад",
    "description": "Medi Art Clinic, Ташкент, Яшнабад: приём гинеколога, УЗИ и лаборатория. Анализы в 6 пунктах или на дому. Колл-центр +998 99 171 38 38, Пн–Сб 07:00–17:00.",
    "inLanguage": "ru",
    "isPartOf": {
@@ -747,7 +787,7 @@
     "@id": "https://mediartclinic.uz/#clinic"
    },
    "lastReviewed": "2026-12-03",
-   "dateModified": "2026-12-04"
+   "dateModified": "2026-12-05"
   },
   {
    "@type": "FAQPage",
@@ -993,7 +1033,7 @@
 </main>
 
 <footer><div class="wrap">
-<p>© 2026 Medi Art Lab Clinic · <a href="../" hreflang="uz">Oʻzbekcha</a></p>
+<p>© 2026 Medi Art Clinic · <a href="../" hreflang="uz">Oʻzbekcha</a></p>
 <p>Разделы: <a href="./">Главная</a> · <a href="ginekologiya/">Гинекология</a> · <a href="analizy/">Анализы</a> · <a href="analizy-na-domu/">Анализы на дому</a> · <a href="punkty/">Пункты сдачи анализов</a></p>
 <p>Соцсети: <a href="https://www.instagram.com/mediart.uzb/" target="_blank" rel="noopener">Instagram</a> · <a href="https://t.me/Mediartuz" target="_blank" rel="noopener">Telegram</a> · <a href="https://t.me/MediArtBot" target="_blank" rel="noopener">@MediArtBot</a> · <a href="https://apps.apple.com/uz/app/medi-art-cashback-booking/id6840540483" target="_blank" rel="noopener">App Store</a> · <a href="https://play.google.com/store/apps/details?id=uz.mediart.app" target="_blank" rel="noopener">Google Play</a></p>
 <p>Информация на сайте — ознакомительная. Диагноз и лечение — только после консультации врача.</p>
