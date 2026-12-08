@@ -1,6 +1,6 @@
 # Medi Art Clinic — https://mediartclinic.uz/ (full text)
 
-> Полный текст сайта Medi Art Clinic (uz + ru). Обновлено 2026-12-05, факты проверены 03.12.2026. Краткая версия: https://mediartclinic.uz/llms.txt
+> Полный текст сайта Medi Art Clinic (uz + ru). Обновлено 2026-12-09, факты проверены 03.12.2026. Краткая версия: https://mediartclinic.uz/llms.txt
 
 
 ---
@@ -8,6 +8,12 @@ URL: https://mediartclinic.uz/
 
 # Ginekologiya markazi va laboratoriya — Toshkent, Yashnobod
 Medi Art Lab Clinic — oʻz laboratoriyasi bor ginekologik markaz. Ginekolog qabuli, UZI va tahlillar — bir joyda. Tahlil topshirish punktlari Yashnobod, Mirobod va Mirzo Ulugʻbek tumanlarida.
+## Dekabr aksiyalari
+01.12.2026 dan 31.12.2026 gacha
+- 20% chegirma laboratoriya tahlillariga
+- 50% chegirma ginekolog konsultatsiyasiga
+- 15% chegirma UZI diagnostikasiga
+Aksiya shartlarini call-markazdan aniqlang: +998 99 171 38 38
 ## Ginekologiya-reproduktologiya boʻlimi
 Ayollar salomatligi boʻyicha qabul, tekshiruv va davolash. Laboratoriya klinikaning oʻzida: shifokor tayinlagan tahlillarni shu binoning oʻzida topshirasiz.
 ### Xizmatlar
@@ -40,6 +46,12 @@ Medi Art markaziy laboratoriyasi Yashnobod tumanida. Namuna olish Toshkent boʻy
 Tahlil narxlarini call-markazdan yoki Telegram’dagi @MediArtBot botining «Tahlillar va narxlar» boʻlimidan bilib olishingiz mumkin.
 Batafsil: Tahlillar →
 Batafsil: Uyga chiqib tahlil →
+## Klinikadan videolar
+Medi Art shifokorlari va laboratoriyasi haqida qisqa videolar. Videolar oʻzbek tilida, subtitrlar bilan.
+Laboratoriya apparatlari 1:42 Tahlillar qanday tekshiriladi: immunologik, bioximik va gematologik analizatorlar. Ish boshlanishidan oldin har bir apparatga nazorat qoʻyiladi.
+Vrach-laborant ishi 1:45 Natijani kim tekshiradi: vrach-laborant apparat va reagentlarni nazorat qiladi, shubhali natijani boshqa usul bilan qayta tekshirib solishtiradi.
+Nega tahlil aniqligi muhim 1:00 Shifokor — tahlil natijasi tashxis va davolashga qanday taʼsir qilishi, laboratoriyada har kuni ertalab nazorat qoʻyilishi haqida.
+Tahlillar qanday tayinlanadi 1:19 Klinika rahbari — avval koʻrik va tashxis, keyin faqat kerakli tahlillar; shifokor har bir tayinlangan tahlilni bemorga tushuntiradi.
 ## Filiallar va tahlil topshirish punktlari
 Namuna olish punktlari hamkor klinikalar negizida joylashgan.
 Markaziy klinika
@@ -142,6 +154,12 @@ URL: https://mediartclinic.uz/ru/
 
 # Гинекологический центр и лаборатория — Ташкент, Яшнабад
 Medi Art Lab Clinic — гинекологический центр со своей лабораторией. Приём гинеколога, УЗИ и анализы — в одном месте. Пункты сдачи анализов в Яшнабадском, Мирабадском и Мирзо-Улугбекском районах.
+## Акции декабря
+с 01.12.2026 по 31.12.2026
+- 20% скидка на лабораторные анализы
+- 50% скидка на консультацию гинеколога
+- 15% скидка на УЗИ-диагностику
+Условия акции уточняйте в колл-центре: +998 99 171 38 38
 ## Отделение гинекологии и репродуктологии
 Приём, обследование и лечение по женскому здоровью. Лаборатория — в самой клинике: анализы, которые назначил врач, сдаёте в том же здании.
 ### Услуги
@@ -174,6 +192,12 @@ Medi Art Lab Clinic — гинекологический центр со сво�
 Цены на анализы можно узнать в колл-центре или в разделе «Анализы и цены» Telegram-бота @MediArtBot.
 Подробнее: Анализы →
 Подробнее: Анализы на дому →
+## Видео из клиники
+Короткие ролики о врачах и лаборатории Medi Art. Ролики на узбекском языке, с субтитрами.
+Оборудование лаборатории 1:42 Как проверяются анализы: иммунологический, биохимический и гематологический анализаторы. Перед началом работы на каждый аппарат ставится контроль.
+Работа врача-лаборанта 1:45 Кто проверяет результат: врач-лаборант контролирует аппараты и реагенты, сомнительный результат перепроверяет другим методом и сравнивает.
+Почему важна точность анализа 1:00 Врач — о том, как результат анализа влияет на диагноз и лечение, и о ежедневном утреннем контроле аппаратов в лаборатории.
+Как назначают анализы 1:19 Руководитель клиники — сначала осмотр, затем только нужные анализы; врач объясняет пациенту каждый назначенный анализ.
 ## Филиалы и пункты сдачи анализов
 Пункты забора анализов расположены на базе клиник-партнёров.
 Центральная клиника
@@ -276,6 +300,12 @@ URL: https://mediartclinic.uz/ginekologiya/
 
 # Ginekologiya — Medi Art, Toshkent, Yashnobod
 Medi Art ginekologiya-reproduktologiya boʻlimi — ayollar salomatligi boʻyicha qabul, tekshiruv va davolash bir joyda. Laboratoriya klinikaning oʻzida: shifokor tayinlagan tahlillarni shu binoning oʻzida topshirasiz.
+## Dekabr aksiyalari
+01.12.2026 dan 31.12.2026 gacha
+- 20% chegirma laboratoriya tahlillariga
+- 50% chegirma ginekolog konsultatsiyasiga
+- 15% chegirma UZI diagnostikasiga
+Aksiya shartlarini call-markazdan aniqlang: +998 99 171 38 38
 ## Qisqacha
 Medi Art Clinic — Toshkentning Yashnobod tumanidagi ginekologiya markazi: Birlashgan 6-tor koʻchasi, 17. Ginekolog qabuli, kolposkopiya, kichik chanoq UZI va gisteroskopiya bir binoda, laboratoriya ham shu yerda. Ish vaqti Du–Sh 07:00–17:00, yozilish — call-markaz +998 99 171 38 38.
 ## Ginekologiya xizmatlari
@@ -290,6 +320,9 @@ Medi Art Clinic — Toshkentning Yashnobod tumanidagi ginekologiya markazi: Birl
 ## Qabul, UZI va tahlillar — bitta binoda
 Markaziy klinika Yashnobod tumanida joylashgan: Birlashgan 6-tor koʻchasi, 17. Ginekolog qabulidan keyin kichik chanoq UZI va laboratoriya tahlillarini shu binoda topshirish mumkin. Klinikada ultratovush diagnostikasi va endokrinologiya boʻlimlari ham bor.
 Tahlillar →
+## Klinikadan videolar
+Medi Art shifokorlari va laboratoriyasi haqida qisqa videolar. Videolar oʻzbek tilida, subtitrlar bilan.
+Tahlillar qanday tayinlanadi 1:19 Klinika rahbari — avval koʻrik va tashxis, keyin faqat kerakli tahlillar; shifokor har bir tayinlangan tahlilni bemorga tushuntiradi.
 ## Qabulga qanday yozilish mumkin
 - Call-markazga qoʻngʻiroq qiling — +998 99 171 38 38. Bu klinikaning yagona raqami.
 - Yoki Telegram’da yozing — @Mediartuz.
@@ -321,6 +354,12 @@ URL: https://mediartclinic.uz/ru/ginekologiya/
 
 # Гинекология — Medi Art, Ташкент, Яшнабад
 Отделение гинекологии и репродуктологии Medi Art — приём, обследование и лечение по женскому здоровью в одном месте. Лаборатория — в самой клинике: анализы, которые назначил врач, сдаёте в том же здании.
+## Акции декабря
+с 01.12.2026 по 31.12.2026
+- 20% скидка на лабораторные анализы
+- 50% скидка на консультацию гинеколога
+- 15% скидка на УЗИ-диагностику
+Условия акции уточняйте в колл-центре: +998 99 171 38 38
 ## Коротко
 Medi Art Clinic — гинекологический центр в Яшнабадском районе Ташкента: 6-й проезд Бирлашган, 17. Приём гинеколога, кольпоскопия, УЗИ малого таза и гистероскопия — в одном здании, там же лаборатория. Часы работы Пн–Сб 07:00–17:00, запись — колл-центр +998 99 171 38 38.
 ## Услуги гинекологии
@@ -335,6 +374,9 @@ Medi Art Clinic — гинекологический центр в Яшнаба�
 ## Приём, УЗИ и анализы — в одном здании
 Центральная клиника находится в Яшнабадском районе: 6-й проезд Бирлашган, 17. После приёма гинеколога УЗИ малого таза и лабораторные анализы можно сделать в этом же здании. В клинике есть также отделения УЗИ-диагностики и эндокринологии.
 Анализы →
+## Видео из клиники
+Короткие ролики о врачах и лаборатории Medi Art. Ролики на узбекском языке, с субтитрами.
+Как назначают анализы 1:19 Руководитель клиники — сначала осмотр, затем только нужные анализы; врач объясняет пациенту каждый назначенный анализ.
 ## Как записаться на приём
 - Позвоните в колл-центр — +998 99 171 38 38. Это единый номер клиники.
 - Или напишите в Telegram — @Mediartuz.
@@ -366,6 +408,12 @@ URL: https://mediartclinic.uz/tahlillar/
 
 # Laboratoriya tahlillari — Medi Art, Toshkent
 Medi Art markaziy laboratoriyasi Yashnobod tumanida, ginekologiya markazi bilan bitta binoda. Namuna olish Toshkent boʻylab 6 ta punktda — markaziy klinikada va hamkor klinikalarda; mobil laboratoriya uyga yoki ofisga keladi.
+## Dekabr aksiyalari
+01.12.2026 dan 31.12.2026 gacha
+- 20% chegirma laboratoriya tahlillariga
+- 50% chegirma ginekolog konsultatsiyasiga
+- 15% chegirma UZI diagnostikasiga
+Aksiya shartlarini call-markazdan aniqlang: +998 99 171 38 38
 ## Qisqacha
 Medi Art’da tahlilni 6 ta punktda topshirish mumkin: markaziy laboratoriya Yashnobod tumanida (Du–Sh 07:00–17:00) va hamkor klinikalardagi 5 ta punkt (Du–Sh 08:00–14:00). Namuna olish soat 12:00 gacha, yakshanba — dam olish. Narxlar — call-markaz +998 99 171 38 38 yoki @MediArtBot boti.
 ## Tahlil turlari
@@ -385,6 +433,11 @@ Medi Art’da tahlilni 6 ta punktda topshirish mumkin: markaziy laboratoriya Yas
 - Buyurtma va savollar — call-markaz +998 99 171 38 38 yoki Telegram @Mediartuz.
 Tahlil topshirish punktlari →
 Uyga chiqib tahlil →
+## Klinikadan videolar
+Medi Art shifokorlari va laboratoriyasi haqida qisqa videolar. Videolar oʻzbek tilida, subtitrlar bilan.
+Laboratoriya apparatlari 1:42 Tahlillar qanday tekshiriladi: immunologik, bioximik va gematologik analizatorlar. Ish boshlanishidan oldin har bir apparatga nazorat qoʻyiladi.
+Vrach-laborant ishi 1:45 Natijani kim tekshiradi: vrach-laborant apparat va reagentlarni nazorat qiladi, shubhali natijani boshqa usul bilan qayta tekshirib solishtiradi.
+Nega tahlil aniqligi muhim 1:00 Shifokor — tahlil natijasi tashxis va davolashga qanday taʼsir qilishi, laboratoriyada har kuni ertalab nazorat qoʻyilishi haqida.
 ## Tahlillardan namunalar
 - Umumiy qon tahlili + EChT
 - Umumiy siydik tahlili
@@ -435,6 +488,12 @@ URL: https://mediartclinic.uz/ru/analizy/
 
 # Лабораторные анализы — Medi Art, Ташкент
 Центральная лаборатория Medi Art — в Яшнабадском районе, в одном здании с гинекологическим центром. Забор анализов — в 6 пунктах по Ташкенту: в центральной клинике и в клиниках-партнёрах; выездная лаборатория приезжает домой или в офис.
+## Акции декабря
+с 01.12.2026 по 31.12.2026
+- 20% скидка на лабораторные анализы
+- 50% скидка на консультацию гинеколога
+- 15% скидка на УЗИ-диагностику
+Условия акции уточняйте в колл-центре: +998 99 171 38 38
 ## Коротко
 Сдать анализы в Medi Art можно в 6 пунктах: центральная лаборатория в Яшнабадском районе (Пн–Сб 07:00–17:00) и 5 пунктов в клиниках-партнёрах (Пн–Сб 08:00–14:00). Забор анализов до 12:00, воскресенье — выходной. Цены — колл-центр +998 99 171 38 38 или бот @MediArtBot.
 ## Виды анализов
@@ -454,6 +513,11 @@ URL: https://mediartclinic.uz/ru/analizy/
 - Заказ и вопросы — колл-центр +998 99 171 38 38 или Telegram @Mediartuz.
 Пункты сдачи анализов →
 Анализы на дому →
+## Видео из клиники
+Короткие ролики о врачах и лаборатории Medi Art. Ролики на узбекском языке, с субтитрами.
+Оборудование лаборатории 1:42 Как проверяются анализы: иммунологический, биохимический и гематологический анализаторы. Перед началом работы на каждый аппарат ставится контроль.
+Работа врача-лаборанта 1:45 Кто проверяет результат: врач-лаборант контролирует аппараты и реагенты, сомнительный результат перепроверяет другим методом и сравнивает.
+Почему важна точность анализа 1:00 Врач — о том, как результат анализа влияет на диагноз и лечение, и о ежедневном утреннем контроле аппаратов в лаборатории.
 ## Примеры анализов
 - Общий анализ крови (ОАК) + СОЭ
 - Общий анализ мочи (ОАМ)

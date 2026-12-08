@@ -125,3 +125,30 @@ footer a{color:#fff}
 .appban a{color:#fff;text-decoration:none;flex:1}
 .appban a strong{margin-left:6px;text-decoration:underline}
 .appban button{background:none;border:0;color:#fff;font-size:1.4rem;line-height:1;padding:4px 8px;cursor:pointer}
+
+/* Видео клиники и акции (08.12) */
+section.media{background:var(--navy-d);color:#e6edf5}
+section.media h2{color:#fff}
+section.media .sub{color:#c3d0de}
+.vids{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(220px,72%);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;-webkit-overflow-scrolling:touch}
+.vid{margin:0;scroll-snap-align:start;background:#fff;border-radius:var(--r);overflow:hidden;color:var(--text);display:flex;flex-direction:column}
+.vid .vplay,.vid video{position:relative;display:block;width:100%;height:auto;aspect-ratio:9/16;background:#0d1b2a;object-fit:cover}
+.vid .vplay img{width:100%;height:100%;object-fit:cover}
+.vid .vplay::after{content:"";position:absolute;left:50%;top:50%;width:62px;height:62px;margin:-31px 0 0 -31px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23fff' d='M8 5v14l11-7z'/%3E%3C/svg%3E") 55% 50%/28px no-repeat;box-shadow:0 6px 18px rgba(0,0,0,.3);transition:transform .15s}
+.vid .vplay:hover::after,.vid .vplay:focus-visible::after{transform:scale(1.08)}
+.vid figcaption{padding:12px 14px 14px;font-size:.92rem;color:var(--muted)}
+.vid figcaption strong{color:var(--navy-d);font-size:1rem}
+.vid .dur{display:inline-block;margin-left:6px;font-size:.78rem;font-weight:600;padding:1px 7px;border-radius:6px;background:#e8eef6;color:var(--navy)}
+.vid .d{display:block;margin-top:4px}
+.promo{margin-top:18px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--red);border-radius:var(--r);padding:14px 18px}
+.promo h2{font-size:1.15rem;margin:0 0 2px}
+.promo .dates{margin:0 0 8px;font-size:.9rem;color:var(--muted)}
+.promo ul{margin:0 0 8px;padding:0;list-style:none;display:grid;gap:4px}
+.promo li{display:flex;gap:10px;align-items:baseline}
+.promo .pct{flex:none;min-width:2.8em;font-weight:800;color:var(--red)}
+.promo .note{margin:0}
+@media (min-width:720px){
+  .vids{grid-auto-flow:row;grid-auto-columns:auto;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));overflow:visible}
+  .vids:has(> .vid:only-child){grid-template-columns:minmax(220px,300px)}
+  .promo ul{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px}
+}
