@@ -1,6 +1,6 @@
 # Medi Art Clinic — https://mediartclinic.uz/ (full text)
 
-> Полный текст сайта Medi Art Clinic (uz + ru). Обновлено 2026-12-09, факты проверены 03.12.2026. Краткая версия: https://mediartclinic.uz/llms.txt
+> Полный текст сайта Medi Art Clinic (uz + ru). Обновлено 2026-12-24, факты проверены 03.12.2026. Краткая версия: https://mediartclinic.uz/llms.txt
 
 
 ---
@@ -143,7 +143,7 @@ Call-markaz
 Telegram
 @Mediartuz
 Instagram
-@mediart.uzb
+@mediart.clinic
 Telegram-bot
 @MediArtBot
 Sayt
@@ -289,7 +289,7 @@ Medi Art Lab Clinic — гинекологический центр и меди�
 Telegram
 @Mediartuz
 Instagram
-@mediart.uzb
+@mediart.clinic
 Telegram-бот
 @MediArtBot
 Сайт
@@ -469,7 +469,7 @@ Barcha punktlarda namuna olish dushanbadan shanbagacha, soat 12:00 gacha. Yaksha
 **Q:** Tahlilga qanday tayyorlanish kerak?
 Koʻpchilik tahlillar uchun ertalab, och qoringa kelish kerak (oxirgi ovqatdan 8–12 soat oʻtib), 1–2 kun oldin yogʻli ovqat va spirtli ichimliklardan voz kechish, bir kun oldin jismoniy va hissiy zoʻriqishdan saqlanish hamda topshirishdan 1–2 soat oldin chekmaslik kerak. Bu umumiy tavsiya. Aniq tahlil boʻyicha tayyorgarlikni call-markazdan soʻrang.
 **Q:** Tahlil natijasini qanday olaman?
-Natijani olish usuli va muddatini call-markazdan soʻrang: +998 99 171 38 38.
+Tayyor natijani Telegram’dagi @MediArtBot botidan olasiz. Muddati yoki boshqa savol boʻlsa, call-markaz: +998 99 171 38 38.
 **Q:** Medi Art laboratoriyasida qanday tahlillar bor?
 10 guruh: Infeksiyalar (antitanachalar); immunitet, boʻgʻimlar va yurak; surtmalar, ekmalar, sitologiya; bioximiya: jigar, buyrak, qand, xolesterin; qon tahlillari va qon ivishi; vitaminlar, temir, suyaklar; gormonlar; siydik va najas tahlillari; onkomarkerlar; pcr diagnostikasi.
 **Q:** Tahlilni qayerda topshirsa boʻladi?
@@ -549,7 +549,7 @@ URL: https://mediartclinic.uz/ru/analizy/
 **Q:** Как подготовиться к сдаче анализов?
 Для сдачи большинства анализов необходимо прийти утром, натощак (через 8–12 часов после последнего приёма пищи), исключить жирную пищу и алкоголь за 1–2 дня, избегать физических и эмоциональных нагрузок накануне, а также отказаться от курения за 1–2 часа до сдачи. Это общая рекомендация клиники. Подготовку к конкретному анализу уточните в колл-центре.
 **Q:** Как получить результаты анализов?
-Способ и срок получения результатов уточните в колл-центре: +998 99 171 38 38.
+Готовый результат можно получить в Telegram-боте @MediArtBot. По срокам и другим вопросам — колл-центр: +998 99 171 38 38.
 **Q:** Какие анализы есть в лаборатории Medi Art?
 10 групп: Инфекции (антитела); иммунитет, суставы и сердце; мазки, посевы, цитология; биохимия: печень, почки, сахар, холестерин; анализы крови и свёртываемость; витамины, железо, кости; гормоны; анализы мочи и кала; онкомаркеры; пцр-диагностика.
 **Q:** Где можно сдать анализы?
